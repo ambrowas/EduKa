@@ -1,0 +1,43 @@
+src/renderer/mockDataTeachers.ts(71,5): error TS2322: Type '"Secundaria"' is not assignable to type '"Infantil" | "Primaria" | "ESBA" | "Bachillerato" | "Profesional"'.
+src/renderer/mockDataTeachers.ts(174,5): error TS2322: Type '"Secundaria"' is not assignable to type '"Infantil" | "Primaria" | "ESBA" | "Bachillerato" | "Profesional"'.
+src/renderer/mockDataTeachers.ts(283,5): error TS2322: Type '"Secundaria"' is not assignable to type '"Infantil" | "Primaria" | "ESBA" | "Bachillerato" | "Profesional"'.
+src/renderer/mockDataTeachers.ts(398,5): error TS2322: Type '"Secundaria"' is not assignable to type '"Infantil" | "Primaria" | "ESBA" | "Bachillerato" | "Profesional"'.
+src/renderer/mockDataTeachers.ts(417,5): error TS2322: Type '"Secundaria"' is not assignable to type '"Infantil" | "Primaria" | "ESBA" | "Bachillerato" | "Profesional"'.
+src/renderer/mockDataTeachers.ts(571,5): error TS2322: Type '"Secundaria"' is not assignable to type '"Infantil" | "Primaria" | "ESBA" | "Bachillerato" | "Profesional"'.
+src/renderer/mockDataTeachers.ts(616,5): error TS2322: Type '"Secundaria"' is not assignable to type '"Infantil" | "Primaria" | "ESBA" | "Bachillerato" | "Profesional"'.
+src/renderer/mockDataTeachers.ts(694,5): error TS2322: Type '"Secundaria"' is not assignable to type '"Infantil" | "Primaria" | "ESBA" | "Bachillerato" | "Profesional"'.
+src/renderer/mockDataTeachers.ts(816,5): error TS2322: Type '"Secundaria"' is not assignable to type '"Infantil" | "Primaria" | "ESBA" | "Bachillerato" | "Profesional"'.
+src/renderer/mockDataTeachers.ts(848,5): error TS2322: Type '"Secundaria"' is not assignable to type '"Infantil" | "Primaria" | "ESBA" | "Bachillerato" | "Profesional"'.
+src/renderer/mockDataTeachers.ts(938,5): error TS2322: Type '"Secundaria"' is not assignable to type '"Infantil" | "Primaria" | "ESBA" | "Bachillerato" | "Profesional"'.
+src/renderer/mockDataTeachers.ts(1002,5): error TS2322: Type '"Secundaria"' is not assignable to type '"Infantil" | "Primaria" | "ESBA" | "Bachillerato" | "Profesional"'.
+src/renderer/mockDataTeachers.ts(1028,5): error TS2322: Type '"Secundaria"' is not assignable to type '"Infantil" | "Primaria" | "ESBA" | "Bachillerato" | "Profesional"'.
+src/renderer/mockDataTeachers.ts(1060,5): error TS2322: Type '"Secundaria"' is not assignable to type '"Infantil" | "Primaria" | "ESBA" | "Bachillerato" | "Profesional"'.
+src/renderer/mockDataTeachers.ts(1111,5): error TS2322: Type '"Secundaria"' is not assignable to type '"Infantil" | "Primaria" | "ESBA" | "Bachillerato" | "Profesional"'.
+src/renderer/mockDataTeachers.ts(1130,5): error TS2322: Type '"Secundaria"' is not assignable to type '"Infantil" | "Primaria" | "ESBA" | "Bachillerato" | "Profesional"'.
+src/renderer/mockDataTeachers.ts(1162,5): error TS2322: Type '"Secundaria"' is not assignable to type '"Infantil" | "Primaria" | "ESBA" | "Bachillerato" | "Profesional"'.
+src/renderer/mockDataTeachers.ts(1374,5): error TS2322: Type '"Secundaria"' is not assignable to type '"Infantil" | "Primaria" | "ESBA" | "Bachillerato" | "Profesional"'.
+src/renderer/mockDataTeachers.ts(1400,5): error TS2322: Type '"Secundaria"' is not assignable to type '"Infantil" | "Primaria" | "ESBA" | "Bachillerato" | "Profesional"'.
+src/renderer/mockDataTeachers.ts(1419,5): error TS2322: Type '"Secundaria"' is not assignable to type '"Infantil" | "Primaria" | "ESBA" | "Bachillerato" | "Profesional"'.
+src/renderer/mockDataTeachers.ts(1438,5): error TS2322: Type '"Secundaria"' is not assignable to type '"Infantil" | "Primaria" | "ESBA" | "Bachillerato" | "Profesional"'.
+src/renderer/mockDataTeachers.ts(1464,5): error TS2322: Type '"Secundaria"' is not assignable to type '"Infantil" | "Primaria" | "ESBA" | "Bachillerato" | "Profesional"'.
+src/renderer/mockDataTeachers.ts(1490,5): error TS2322: Type '"Secundaria"' is not assignable to type '"Infantil" | "Primaria" | "ESBA" | "Bachillerato" | "Profesional"'.
+src/renderer/mockDataTeachers.ts(1580,5): error TS2322: Type '"Secundaria"' is not assignable to type '"Infantil" | "Primaria" | "ESBA" | "Bachillerato" | "Profesional"'.
+src/renderer/mockDataTeachers.ts(1625,5): error TS2322: Type '"Secundaria"' is not assignable to type '"Infantil" | "Primaria" | "ESBA" | "Bachillerato" | "Profesional"'.
+src/renderer/mockDataTeachers.ts(1702,5): error TS2322: Type '"Secundaria"' is not assignable to type '"Infantil" | "Primaria" | "ESBA" | "Bachillerato" | "Profesional"'.
+src/renderer/mockDataTeachers.ts(1772,5): error TS2322: Type '"Secundaria"' is not assignable to type '"Infantil" | "Primaria" | "ESBA" | "Bachillerato" | "Profesional"'.
+src/renderer/mockDataTeachers.ts(1848,5): error TS2322: Type '"Secundaria"' is not assignable to type '"Infantil" | "Primaria" | "ESBA" | "Bachillerato" | "Profesional"'.
+src/renderer/mockDataTeachers.ts(1976,5): error TS2322: Type '"Secundaria"' is not assignable to type '"Infantil" | "Primaria" | "ESBA" | "Bachillerato" | "Profesional"'.
+src/renderer/mockDataTeachers.ts(2054,5): error TS2322: Type '"Secundaria"' is not assignable to type '"Infantil" | "Primaria" | "ESBA" | "Bachillerato" | "Profesional"'.
+src/renderer/mockDataTeachers.ts(2131,5): error TS2322: Type '"Secundaria"' is not assignable to type '"Infantil" | "Primaria" | "ESBA" | "Bachillerato" | "Profesional"'.
+src/renderer/mockDataTeachers.ts(2195,5): error TS2322: Type '"Secundaria"' is not assignable to type '"Infantil" | "Primaria" | "ESBA" | "Bachillerato" | "Profesional"'.
+src/renderer/mockDataTeachers.ts(2317,5): error TS2322: Type '"Secundaria"' is not assignable to type '"Infantil" | "Primaria" | "ESBA" | "Bachillerato" | "Profesional"'.
+src/renderer/mockDataTeachers.ts(2349,5): error TS2322: Type '"Secundaria"' is not assignable to type '"Infantil" | "Primaria" | "ESBA" | "Bachillerato" | "Profesional"'.
+src/renderer/mockDataTeachers.ts(2439,5): error TS2322: Type '"Secundaria"' is not assignable to type '"Infantil" | "Primaria" | "ESBA" | "Bachillerato" | "Profesional"'.
+src/renderer/mockDataTeachers.ts(2471,5): error TS2322: Type '"Secundaria"' is not assignable to type '"Infantil" | "Primaria" | "ESBA" | "Bachillerato" | "Profesional"'.
+src/renderer/mockDataTeachers.ts(2548,5): error TS2322: Type '"Secundaria"' is not assignable to type '"Infantil" | "Primaria" | "ESBA" | "Bachillerato" | "Profesional"'.
+src/renderer/modules/ministry/MinistryHub.tsx(8,1): error TS6133: 'Icons' is declared but its value is never read.
+src/renderer/modules/ministry/TeachersManagement.tsx(34,47): error TS2339: Property 'name' does not exist on type 'Teacher'.
+src/renderer/modules/ministry/TeachersManagement.tsx(35,58): error TS2339: Property 'specialty' does not exist on type 'Teacher'.
+src/renderer/modules/ministry/TeachersManagement.tsx(35,74): error TS2339: Property 'assignedSchoolId' does not exist on type 'Teacher'.
+src/renderer/views/StudentStats.tsx(31,43): error TS2367: This comparison appears to be unintentional because the types '"Bachillerato" | "Profesional"' and '"Secundaria"' have no overlap.
+src/renderer/views/StudentStats.tsx(60,47): error TS2367: This comparison appears to be unintentional because the types '"Primaria" | "Bachillerato" | "Profesional"' and '"Secundaria"' have no overlap.

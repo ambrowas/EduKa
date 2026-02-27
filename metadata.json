@@ -1,0 +1,5 @@
+{
+  "name": "Edu.K",
+  "description": "Plataforma Edu.K para el Ministerio de Educacion. Centralizacion de datos, emision de boletines seguros y verificacion mediante QR.",
+  "requestFramePermissions": []
+}
